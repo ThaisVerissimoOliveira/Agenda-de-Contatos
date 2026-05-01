@@ -1,0 +1,178 @@
+/* FUNDO GERAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff0f5;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(255, 105, 180, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #d63384;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.field {
+  flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.field input {
+  padding: 10px;
+  border: 1px solid #f8c8dc;
+  border-radius: 8px;
+  background: #fffafd;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: #ff69b4;
+}
+
+/* ERRO */
+.field small {
+  color: #dc3545;
+  font-size: 12px;
+}
+
+/* BOTÕES DO FORM */
+.buttons button,
+.form button {
+  height: 40px;
+  padding: 0 20px;
+  border: none;
+  background: #ff69b4; 
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover,
+.form button:hover {
+  background: #e0559f;
+}
+
+/* TABELA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #ff69b4;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #f3d6e4;
+  text-align: center;
+}
+
+td input {
+  width: 100%;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BOTÕES */
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit {
+  background: #9b59b6;
+  color: white;
+}
+
+.edit:hover {
+  background: #7d3c98;
+}
+
+.delete {
+  background: #dc3545;
+  color: white;
+}
+
+.delete:hover {
+  background: #b02a37;
+}
+
+/* SALVAR → VERDE */
+.save {
+  background: #28a745;
+  color: white;
+}
+
+.save:hover {
+  background: #1e7e34;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+
+  .form {
+    flex-direction: column;
+  }
+
+  .form button {
+    width: 100%;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  th {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    background: #fffafd;
+    padding: 10px;
+    border-radius: 12px;
+  }
+
+  td {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+  }
+
+  td::before {
+    font-weight: bold;
+    color: #d63384;
+  }
+
+  td:nth-child(1)::before { content: "Nome: "; }
+  td:nth-child(2)::before { content: "Telefone: "; }
+  td:nth-child(3)::before { content: "E-mail: "; }
+  td:nth-child(4)::before { content: "Ações: "; }
+}
